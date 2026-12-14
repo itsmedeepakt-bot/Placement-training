@@ -1,0 +1,16 @@
+import java.util.Scanner; // Required for Scanner to work
+
+class Prg1 {
+    public static void main(String args[]) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter No : ");
+        int no = sc.nextInt();
+
+        for (int i = 1; i <= no; i++) { // Outer loop: controls rows
+            for (int j = 1; j <= i; j++) { // Inner loop: controls columns
+                System.out.print(i + " ");
+            }
+            System.out.println(); // Moves to the next line after each row
+        }
+    }
+}

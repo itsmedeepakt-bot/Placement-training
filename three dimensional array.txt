@@ -1,0 +1,30 @@
+import java.util.Scanner;
+
+public class Prg1 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        
+        System.out.print("Enter No : ");
+        int no = sc.nextInt();
+        
+        int a = 1;
+        int arr[][][] = new int[no][no][no];
+        
+        for (int m = 0; m < no; m++) // Matrix
+        {
+            System.out.println("Matrix : " + m);
+            for (int i = 0; i < no; i++) // Row
+            {
+                for (int j = 0; j < no; j++) // Col
+                {
+                    arr[m][i][j] = a++;
+                    System.out.print(arr[m][i][j] + " ");
+                }
+                System.out.println();
+            }
+            System.out.println("\n");
+        }
+        
+        sc.close();
+    }
+}

@@ -1,0 +1,3 @@
+https://www.ssec.wisc.edu/~tomw/java/unicode.htm - Unicode
+
+https://unicode.org/emoji/charts/full-emoji-list.html - emoji

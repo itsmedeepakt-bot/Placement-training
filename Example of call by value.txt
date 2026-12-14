@@ -1,0 +1,22 @@
+/ Example of call by value
+class Swap
+{
+void method(int a,int b) // Parameterized method
+{
+int temp=a;
+a=b;
+b=temp;
+}
+}
+class Main1
+{
+public static void main(String args[]) // Entry point
+{
+Swap s=new Swap();
+int a=10;
+int b=5;
+s.method(a,b);
+System.out.println("a is : " + a);
+System.out.println("b is : " + b);
+}
+}

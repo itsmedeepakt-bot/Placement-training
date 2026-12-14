@@ -1,0 +1,37 @@
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner (System.in);
+     String season = sc.nextLine();
+        
+        switch(season){
+                case "dec":
+                case "jan":
+                case "feb":
+                System.out.println(season+"Winter");
+                break;
+            case "March":
+                case "Apr":
+            case "may":
+            case "june":
+                System.out.println(season+"summer");
+                break;
+            case "july":
+            case "aug":
+            case "spet":
+                 System.out.println(season+"MOnsoon");
+                break;
+                case "oct":
+            case "nov":
+                
+                System.out.println(season+"monsoon/Autumn");
+                
+                break;
+            default:
+                System.out.println(season+"is not vowel");
+            
+                
+                
+        }
+    }
+} 
